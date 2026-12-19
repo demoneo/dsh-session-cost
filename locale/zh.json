@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "会话费用",
+    "description": "在输入框下方的统计栏里显示当前对话按 DeepSeek 官方价目估算的消耗金额；点击金额可按模型和高峰、空闲时段查看 token 分项。金额来自 DeepSeek 官方公开价目与提供方上报的 token，是估算而非账单：未计优惠、赠送额度和取整，实际扣费以 DeepSeek 平台账单为准。仅对 DeepSeek 官方提供方（deepseek-account、deepseek-official）与已收录的模型计价，其余路由只列 token，不计入合计；存在这类 token 时徽标会注明“部分未计价”。峰谷按北京时间并排除 2026–2027 年法定节假日。价目核对日期 2026-12-19。"
+  }
+}

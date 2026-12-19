@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session cost",
+    "description": "Shows the estimated money cost of the current conversation beside the composer's token statistics. Click the amount for the token breakdown by model and peak or off-peak tier. The estimate uses DeepSeek official list prices and provider-reported tokens; it is not a bill — discounts, granted credit and rounding are excluded, and the actual charge on the DeepSeek platform prevails. Only DeepSeek official providers (deepseek-account and deepseek-official) with a listed model are priced; other routes show their tokens but do not count, and the pill then says it is partly unpriced. Peak and off-peak tiers use Beijing time and exclude Chinese statutory holidays for 2026–2027. Price list checked 2026-12-19."
+  }
+}

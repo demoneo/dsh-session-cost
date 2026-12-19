@@ -1,0 +1,10 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="session-cost-gold" x1="8" y1="6" x2="28" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6D36B" />
+      <stop offset="1" stop-color="#D9952E" />
+    </linearGradient>
+  </defs>
+  <circle cx="18" cy="18" r="11.25" stroke="url(#session-cost-gold)" stroke-width="2.6" />
+  <path d="M12.9 11.8L18 17.2L23.1 11.8M18 17.2V25.2M12.6 19.3H23.4M12.6 22.2H23.4" stroke="url(#session-cost-gold)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
